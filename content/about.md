@@ -14,9 +14,11 @@ So when I take on TouchDesigner work, you get someone who reads a score and writ
 ## Selected recognition
 
 - SXSW London showcase, 2026
-- Studio Innovation Fund, 2026
+- Battersea Park Fireworks, headline audiovisual show for 50,000 a night, 2024
+- Glastonbury Festival, Sunny’s Stage, 2024
+- Studio Innovation Fund, Bath Spa University, 2025
 - MyWorld Fellowship, 2024
-- Arts Council England project grants, 2019 and 2024
+- Arts Council England project grants, 2019, 2024 and 2026
 - CreaTech 100, Ones to Watch, UK Creative Industries Council, 2021
 - Rising Star, Cambridge University Festival of Ideas, 2012
 - Prize for New Music, Shostakovich International Piano Competition, 2001

@@ -1,8 +1,8 @@
 +++
 title = 'Concert visuals and lighting'
-period = '2022–'
+period = '2019–'
 tools = 'TouchDesigner, Python, MIDI'
-where = 'SXSW London, 2026'
+where = 'SXSW London · Battersea Park Fireworks · Glastonbury'
 weight = 20
 image = '/img/projects/live-sxsw.jpg'
 image_alt = 'Charlie at the piano on a dark stage'
@@ -12,6 +12,8 @@ summary = 'My concerts are piano with a system of visuals and lights that listen
 +++
 
 I perform my albums *Say You’re With Me* and *The Book of Fixed Stars* as a solo show: piano, plus visuals and lighting that react to the playing. Nothing is cued to a click track. If I take a piece slower, or improvise, the visuals go with me.
+
+I’ve used it in every concert since 2019, including a headline audiovisual show at Battersea Park Fireworks for audiences of 50,000 a night, Glastonbury’s Sunny’s Stage, a UK tour of science and arts festivals, and SXSW London.
 
 Doing this as the performer taught me most of what I know about building for a stage. Load-in is short. Venues differ. The system has to come up from cold and recover if something drops out, because I’m at the piano and can’t touch a laptop mid-set.
 
