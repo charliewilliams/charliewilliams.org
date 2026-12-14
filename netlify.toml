@@ -12,3 +12,13 @@
     X-Frame-Options = "SAMEORIGIN"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Old iOS-era URLs
+[[redirects]]
+  from = "/work/"
+  to = "/ios/"
+  status = 301
+[[redirects]]
+  from = "/work/*"
+  to = "/ios/:splat"
+  status = 301

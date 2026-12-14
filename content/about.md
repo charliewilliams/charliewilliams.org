@@ -1,39 +1,41 @@
 +++
 title = 'About'
-summary = 'Senior iOS engineer, shipping great software since 2012. Based in Bath; US and UK citizen.'
+summary = 'Composer, pianist and software engineer, based in Bath. I build interactive and audiovisual systems, mostly in TouchDesigner and Python.'
 +++
 
 <img class="portrait" src="/img/charlie.jpg" alt="Charlie Hooper-Williams">
 
-I have been shipping great software since 2012, starting at Shazam, and have been building for iOS for most of the time the iPhone has existed. Usually solo or in a small team, and often walking into something that is on fire and needs immediate triage.
+I trained as a concert pianist at Northwestern, then did an MPhil at Cambridge’s Centre for Music and Science, where my research included SingSmash, a singing-controlled game for iPhone. I joined Shazam’s iOS team in 2012 and have worked as a software engineer ever since.
 
-The basics: one of five engineers on the iOS team at **Shazam**, where I designed and coded the listening animations; **Lead iOS Developer at Learn With Homer**, where I trained the whole engineering team on Swift and led them through the company's acquisition; **sole iOS developer on River Health**, a telehealth product, for several years; and **fractional CTO at Wingman**, where I onshored an agency-built MVP, including its backend and cloud infrastructure, and turned it into a product worth scaling.
+For most of that time the music and the code ran side by side. I wrote apps for clients during the week and built generative visuals, electronic instruments and sensor networks for my own work. Over the last few years they’ve merged. My concerts now run with a live system of visuals and lighting that I built in TouchDesigner, and that system grew into [Play & See](/projects/play-and-see/), an installation that premiered at Arnolfini and has run on the children’s ward at the Royal United Hospital in Bath.
 
-I work through my own UK limited company, Charlie Robert Williams Ltd, and have done since 2014, for US and UK clients. For a long stretch of that I was represented by [10x Management](https://10xmanagement.com), who still put work my way on a non-exclusive basis.
+So when I take on TouchDesigner work, you get someone who reads a score and writes production software, and has had to keep both working in front of an audience.
 
-## Teaching engineers is not a side effect
+## Selected recognition
 
-The thing I get asked to do most often, after building the product, is bring a team up to a standard. That is not accidental: I have been teaching for most of my career.
+- SXSW London showcase, 2026
+- Studio Innovation Fund, 2026
+- MyWorld Fellowship, 2024
+- Arts Council England project grants, 2019 and 2024
+- CreaTech 100, Ones to Watch, UK Creative Industries Council, 2021
+- Rising Star, Cambridge University Festival of Ideas, 2012
+- Prize for New Music, Shostakovich International Piano Competition, 2001
 
-- **Swift course, NewCircle** (San Francisco, 2015), for client Epocrates
-- **Lecturer, Columbia College Chicago** (2006–2010), MFA Music Composition for the Screen
-- **Faculty, Northwestern University School of Music** (2001–2003)
-- **CodeFirst:Girls** (2014–2015), instructor supporting university-enrolled women beginning to code, in Bath
-- **Creative coding workshops** (2019–2025), across UK venues and at Knowle West Media Centre, Bristol, introducing artists to generative tools and interaction design
-- **TEDxBath** (2019), *How I See Music Using Code*, on audiovisual performance systems
+## Talks and teaching
 
-So when I say I trained Homer's entire engineering team on Swift, that was not a one-off favour. It's something I have longstanding experience with, and it is usually the most durable part of an engagement: the team is still there after I have gone.
+- *How I See Music Using Code*, TEDxBath, 2019, and *What if you could see music?*, TEDxCorsham, 2019
+- *Biomimetic Electronics*, Pervasive Media Studio and University of Bristol, 2018
+- TouchDesigner and creative coding workshops, Bath and Knowle West Media Centre, Bristol, 2019 onwards
+- Lecturer, MFA Music Composition for the Screen, Columbia College Chicago, 2006–2010
+- Faculty, Northwestern University School of Music, 2001–2003
+- Swift course for Epocrates through NewCircle, San Francisco, 2015, and CodeFirst:Girls, Bath, 2014–2015
 
-## The other half
+## The software side
 
-I am also a composer and pianist, recording under my own name. I hold an MPhil with Distinction from the University of Cambridge's Centre for Music and Science, and was previously a prizewinning concert pianist. I am currently building **Play & See**, an interactive installation that lets anyone explore a piano connected to a live visuals system, funded by Arts Council England, Bath Spa University and the Marchus Trust.
+Shazam’s iOS team, where I built the listening animation. Lead iOS at Learn With Homer through its acquisition. Six years as fractional CTO at Wingman. Apps of my own including SingSmash and Jingle+, which passed half a million downloads. The details are on the [iOS page](/ios/).
 
-That is not a hobby I keep separate from the engineering. It is real-time graphics, sensor input and live systems that have to survive unsupervised public use, and the underlying problem is the one I have been working on the whole time: making a complex system feel obvious to someone who has never seen it before.
+## Elsewhere
 
-Earlier work in the same vein: **SingSmash**, a singing-controlled iOS game featured by BBC Music Magazine, Classic FM and ITV, and **Jingle+**, a physical-modeling shaker app with over half a million downloads. More going back to 1997 at [c.harl.ie](https://c.harl.ie).
+My albums, concert dates and the Play & See booking pages are at [charliehooperwilliams.com](https://charliehooperwilliams.com). Older projects going back to 1997 are at [c.harl.ie](https://c.harl.ie).
 
-## Getting in touch
-
-The fastest way is email: **[c@harl.ie](mailto:c@harl.ie)**. Tell me what is stuck and I will tell you whether I am the right person for it.
-
-<div class="btn-row"><a class="btn" href="mailto:c@harl.ie">Email me</a> <a class="btn ghost" href="/CHooperWilliams-CV-2026.pdf">Download CV (PDF)</a></div>
+The best way to reach me is email: [c@harl.ie](mailto:c@harl.ie).

@@ -1,70 +1,74 @@
 {{ define "main" }}
-<div class="wrap">
-  <section class="hero">
-    <div class="eyebrow">{{ .Site.Params.role }}</div>
-    <h1>{{ .Site.Params.blurb }}</h1>
-    <p class="lede">I started my career as one of five engineers building Shazam — the app that let you point a phone at a speaker and find out what was playing. The recognition engine was a black box to me. My work was everything around it: making something probabilistic and invisible feel instant and trustworthy to people who had never heard the word <em>fingerprint</em>.</p>
-    <p class="lede">That turns out to be good preparation for now, when a lot of companies have a model and no real idea how to put a product around it.</p>
-    <div class="availability"><span class="dot"></span>{{ .Site.Params.availability }}</div>
-  </section>
-</div>
+<figure class="hero-img">
+  <img src="/img/projects/play-and-see.jpg" alt="A visitor plays a piano in front of a large projected image that moves with the music">
+  <figcaption><a href="/projects/play-and-see/">Play &amp; See</a>, an interactive piano installation built in TouchDesigner.</figcaption>
+</figure>
 
-<section class="band">
-  <div class="wrap">
-    <div class="eyebrow">What I do</div>
-    <h2>Two ways to work together</h2>
-    <div class="shapes">
-      <div class="shape">
-        <div class="eyebrow">Embedded</div>
-        <h3>Senior iOS engineer on your team</h3>
-        <p>Hands-on Swift and SwiftUI work, shipping features and raising the bar for the people around me. I have also led mobile as fractional CTO and head of mobile, so I can take on as much ownership as the team needs.</p>
-        <ul>
-          <li>Feature delivery, from design to App Store</li>
-          <li>Architecture, code review and mentoring</li>
-          <li>Release process and App Store relationship</li>
-          <li>Technical leadership when you need it</li>
-        </ul>
-      </div>
-      <div class="shape">
-        <div class="eyebrow">Fixed scope</div>
-        <h3>Something urgent and specific</h3>
-        <p>An app that has stopped shipping, or was built by someone who is no longer around. I have done this repeatedly, including taking a full stack back from an offshore agency.</p>
-        <ul>
-          <li>Releases that keep failing App Store review</li>
-          <li>Codebases nobody on the team understands</li>
-          <li>Crash rates and performance regressions</li>
-          <li>Extracting a product from an outside vendor</li>
-        </ul>
-      </div>
+<div class="wrap">
+  <section class="intro">
+    <div>
+      <h1>I build interactive installations and live visual systems, mostly in TouchDesigner and Python.</h1>
+    </div>
+    <div class="tools">
+      <b>Working in:</b> TouchDesigner, Python, MIDI, sensors and microcontrollers (Arduino, Teensy), projection and lighting.<br>
+      <b>Before that:</b> openFrameworks, Processing, C++.<br>
+      <b>Day job since 2012:</b> Swift and iOS.
+    </div>
+  </section>
+
+  <div class="intro" style="margin-top:36px; align-items:start">
+    <div>
+      <p class="big">I’m a composer and pianist, and I’ve been a professional software engineer since 2012. Most of my work sits where those overlap: systems that respond to people in real time and keep working when there’s nobody technical in the room.</p>
+      <p class="big">My own pieces include <a href="{{ "/projects/play-and-see/" | relURL }}">Play &amp; See</a>, which tours and has run on a children’s ward in Bath, and the reactive visuals and lighting for my <a href="{{ .Site.Params.music_site }}">concerts</a>. I also take on TouchDesigner and Python work for artists, studios, venues and agencies.</p>
+    </div>
+    <div>
+      <p><a class="button" href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
     </div>
   </div>
-</section>
 
-<section class="band">
-  <div class="wrap">
-    <div class="eyebrow">Selected work</div>
-    <h2>Shipping great software since 2012, mostly solo or in small teams</h2>
-    <div class="work-list">
-      {{ range (where .Site.RegularPages "Section" "work").ByWeight }}
-      <a class="work-item" href="{{ .RelPermalink }}">
-        <span class="work-title">{{ .Title }}</span>
-        <span class="work-meta">{{ with .Params.role }}{{ . }}{{ end }}{{ if and .Params.role .Params.period }} · {{ end }}{{ with .Params.period }}{{ . }}{{ end }}</span>
-        <span class="work-sum">{{ .Params.summary }}</span>
-      </a>
+  <section class="section">
+    <div class="section-head">
+      <h2>More projects</h2>
+      <a href="{{ "/projects/" | relURL }}">All projects</a>
+    </div>
+    <div class="grid">
+      {{ range first 4 (after 1 (where .Site.RegularPages "Section" "projects").ByWeight) }}
+        {{ partial "tile.html" (dict "page" . "class" "") }}
       {{ end }}
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="band">
-  <div class="wrap">
-    <div class="eyebrow">How it starts</div>
-    <h2>Let’s start with a short look at what you have</h2>
-    <p class="lede">Nobody should commit to six months of anything with someone they have not worked with. A Mobile Health Check, scoped and quoted at a fixed price after you tell me about the project, gets you a written assessment — architecture, release process, crash rate, App Store exposure, and what I would do about it, whether or not we carry on afterwards.</p>
-    <div class="btn-row">
-      <a class="btn" href="{{ "/services/" | relURL }}">What that involves</a>
-      <a class="btn ghost" href="mailto:{{ .Site.Params.email }}">Email me</a>
+  <section class="section">
+    <div class="section-head">
+      <h2>Work I take on</h2>
+      <a href="{{ "/services/" | relURL }}">More detail</a>
     </div>
-  </div>
-</section>
+    <div class="offers">
+      <div class="offer">
+        <h3>TouchDesigner development</h3>
+        <p>Building the system behind an installation, exhibit or show, or joining a team that already has one. Python inside TouchDesigner, custom components, and making a project fast and stable enough to run all day.</p>
+      </div>
+      <div class="offer">
+        <h3>Sensors, instruments and hardware</h3>
+        <p>Getting the physical world into the patch: pianos and MIDI controllers, distance and motion sensors, microcontrollers. I’ve built instruments from scratch and know where the wiring tends to fail.</p>
+      </div>
+      <div class="offer">
+        <h3>Live visuals for musicians</h3>
+        <p>Visuals and lighting that follow a live performance instead of a timeline. I play my own shows with one, so I know what a performer needs on stage.</p>
+      </div>
+      <div class="offer">
+        <h3>Teaching TouchDesigner</h3>
+        <p>Workshops for beginners and for artists who want to move off templates. I’ve taught since 2001, at Northwestern, Columbia College Chicago and in community settings.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="aside">
+    <h2>Need an iOS engineer?</h2>
+    <div>
+      <p>I still take iOS contracts. I was one of five iOS engineers at Shazam, led iOS at Learn With Homer through an acquisition, and was a fractional CTO for six years. Swift, SwiftUI, App Store delivery, and rescuing apps that have stopped shipping.</p>
+      <p><a href="{{ "/ios/" | relURL }}">iOS case studies and rates</a></p>
+    </div>
+  </section>
+</div>
 {{ end }}

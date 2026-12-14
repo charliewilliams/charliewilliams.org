@@ -1,10 +1,24 @@
 <footer class="site-foot">
   <div class="wrap">
-    <span>{{ .Site.Params.name }}</span>
-    <span>Bath, United Kingdom · US &amp; UK citizen</span>
-    <span class="spacer"></span>
-    <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a>
-    <a href="{{ .Site.Params.linkedin }}">LinkedIn</a>
-    <a href="{{ .Site.Params.projects_site }}">Projects &amp; other work</a>
+    <div>
+      <div class="k">{{ .Site.Params.name }}</div>
+      <p>Bath, UK. US and UK citizen.<br><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
+    </div>
+    <div>
+      <div class="k">Elsewhere</div>
+      <ul>
+        <li><a href="{{ .Site.Params.music_site }}">Music and live shows</a></li>
+        <li><a href="{{ .Site.Params.installations_url }}">Play &amp; See installation</a></li>
+        <li><a href="{{ .Site.Params.projects_site }}">Older projects, 1997 onwards</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="k">&nbsp;</div>
+      <ul>
+        <li><a href="{{ .Site.Params.github }}">GitHub</a></li>
+        <li><a href="{{ .Site.Params.linkedin }}">LinkedIn</a></li>
+        <li><a href="{{ "/ios/" | relURL }}">iOS contracting</a></li>
+      </ul>
+    </div>
   </div>
 </footer>

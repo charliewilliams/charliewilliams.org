@@ -1,0 +1,27 @@
+{{ define "main" }}
+<article>
+  <div class="wrap">
+    <div class="page-head">
+      <div class="meta" style="margin:0 0 18px"><a href="{{ "/ios/" | relURL }}">iOS</a>{{ with .Params.client }}<span>{{ . }}</span>{{ end }}</div>
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.summary }}<p class="lede">{{ . }}</p>{{ end }}
+      <div class="meta">
+        {{ with .Params.role }}<span><b>{{ . }}</b></span>{{ end }}
+        {{ with .Params.period }}<span>{{ . }}</span>{{ end }}
+        {{ with .Params.stack }}<span>{{ . }}</span>{{ end }}
+      </div>
+    </div>
+    {{ with .Params.image }}
+    <figure class="fig" style="max-width:640px">
+      <img src="{{ . }}" alt="{{ $.Params.image_alt | default $.Title }}" loading="lazy">
+      {{ with $.Params.image_caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+    {{ end }}
+    <div class="prose">{{ .Content }}</div>
+    <div class="links">
+      <a class="button" href="mailto:{{ .Site.Params.email }}">Talk about your app</a>
+      <a href="{{ "/ios/" | relURL }}">All iOS work</a>
+    </div>
+  </div>
+</article>
+{{ end }}

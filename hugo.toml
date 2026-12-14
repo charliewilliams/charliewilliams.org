@@ -7,14 +7,17 @@ disableKinds = ['taxonomy','term']
 
 [params]
 name = 'Charlie Hooper-Williams'
-role = 'Senior iOS Engineer · Mobile Lead'
-blurb = 'Senior iOS engineer, shipping great software since 2012.'
+role = 'Creative technologist'
+description = 'Creative technologist in Bath, UK. Interactive installations, live visuals and real-time systems in TouchDesigner and Python. Also a senior iOS engineer since 2012.'
 email = 'c@harl.ie'
 cv_url = '/CHooperWilliams-CV-2026.pdf'
 linkedin = 'https://www.linkedin.com/in/charlieh-w/'
+github = 'https://github.com/charliewilliams'
+music_site = 'https://charliehooperwilliams.com'
+installations_url = 'https://charliehooperwilliams.com/installations/'
 projects_site = 'https://c.harl.ie'
-availability = 'Available from mid-October 2026'
-rate_from = 175
+og_image = '/img/projects/play-and-see.jpg'
+ios_rate_from = 175
 
 [markup]
   [markup.goldmark]
@@ -23,14 +26,18 @@ rate_from = 175
 
 [menu]
   [[menu.main]]
-    name = 'Work'
-    url = '/work/'
+    name = 'Projects'
+    url = '/projects/'
     weight = 1
   [[menu.main]]
     name = 'Services'
     url = '/services/'
     weight = 2
   [[menu.main]]
+    name = 'iOS'
+    url = '/ios/'
+    weight = 3
+  [[menu.main]]
     name = 'About'
     url = '/about/'
-    weight = 3
+    weight = 4

@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="wrap">
+  <div class="page-head">
+    <h1>{{ .Params.heading | default .Title }}</h1>
+    {{ with .Content }}<div class="lede">{{ . }}</div>{{ end }}
+  </div>
+  <div class="grid">
+    {{ range $i, $p := .Pages.ByWeight }}
+      {{ partial "tile.html" (dict "page" $p "class" (cond (eq $i 0) "wide" "")) }}
+    {{ end }}
+  </div>
+</div>
+{{ end }}
