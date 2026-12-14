@@ -26,7 +26,7 @@ summary = 'Alongside the creative work, I’ve been shipping iOS apps since 2012
 <div class="offer">
 <h3>Fractional CTO or Head of Mobile<br><span class="small">Monthly retainer</span></h3>
 <div>
-<p>Two or three days a week. Direction, releases, hiring and code review, for companies with a real product and nobody senior owning mobile. This is how I worked at Wingman and Catnip.</p>
+<p>Two or three days a week. Direction, releases, hiring and code review, for companies with a real product and nobody senior owning mobile. This is how I worked at Wingman.</p>
 </div>
 </div>
 

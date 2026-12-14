@@ -1,5 +1,6 @@
 +++
 title = 'A music social network MVP, at half the estimate'
+draft = true
 client = 'KMGMT'
 role = 'Fractional iOS Developer'
 period = '2025'
