@@ -1,5 +1,6 @@
 +++
 title = 'Baby Pod'
+draft = true
 period = '2026'
 tools = 'TouchDesigner, Python, distance sensors'
 where = 'Commission for Jim Cornick'
