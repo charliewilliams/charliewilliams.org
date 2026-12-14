@@ -1,8 +1,44 @@
 +++
 title = 'Services'
-heading = 'What I can do for you'
-summary = 'I work with artists, studios, agencies, museums and venues, either on a whole system or as an extra pair of hands on a team that already has one.'
+heading = 'Services'
+summary = 'I work with product companies on their apps, and with artists, studios, agencies and venues on installations and live shows. Either a whole system, or an extra pair of hands on a team that already has one.'
 +++
+
+## Apps and product
+
+<div class="offers">
+
+<div class="offer">
+<h3>Senior iOS engineering<br><span class="small">From $175/hour</span></h3>
+<div>
+<p>Embedded with your team or on a defined piece of work. Swift and SwiftUI feature delivery, releases stuck in App Store review, codebases nobody left on the team wrote, and getting a product back from an outside agency.</p>
+</div>
+</div>
+
+<div class="offer">
+<h3>Mobile Health Check<br><span class="small">Fixed price, quoted per project</span></h3>
+<div>
+<p>A short look at what you have, with a written assessment you can use whether or not you hire me afterwards: architecture, release process, crash rate, App Store and privacy exposure, and a prioritised plan.</p>
+</div>
+</div>
+
+<div class="offer">
+<h3>Fractional CTO or Head of Mobile<br><span class="small">Monthly retainer</span></h3>
+<div>
+<p>Two or three days a week: direction, releases, hiring and code review, for companies with a real product and nobody senior owning mobile. This is how I worked at Wingman for six years.</p>
+</div>
+</div>
+
+<div class="offer">
+<h3>Audio and music apps</h3>
+<div>
+<p>Apps that listen, respond to sound or make it. I built Shazam’s listening animation, a game played by singing, and a physical-modelling instrument with half a million downloads, and I read music as well as code. Also companion apps and iPad builds for installations.</p>
+</div>
+</div>
+
+</div>
+
+## Installations and live visuals
 
 <div class="offers">
 
@@ -42,13 +78,6 @@ summary = 'I work with artists, studios, agencies, museums and venues, either on
 </div>
 </div>
 
-<div class="offer">
-<h3>Apps that go with the installation</h3>
-<div>
-<p>Companion apps, iPad kiosks, and taking an installation onto iPhone and iPad. I’ve been a senior iOS engineer since 2012, so this is the same person rather than a subcontractor. <a href="/ios/">More on iOS work</a>.</p>
-</div>
-</div>
-
 </div>
 
 ## Upcoming workshops
@@ -59,8 +88,10 @@ summary = 'I work with artists, studios, agencies, museums and venues, either on
 
 **Where.** Based in Bath, UK, within easy reach of Bristol and London. Happy to be onsite for install, tech rehearsal and opening, and to work remotely the rest of the time. I hold US and UK citizenship, so US work needs no visa.
 
-**How I bill.** Through my own limited company, Charlie Robert Williams Ltd, by the day or by fixed-price project. Tell me what you’re making and when it opens, and I’ll come back with a quote.
+**Hours.** UK-based, with meetings in the afternoon overlap, which covers a US East Coast morning.
 
-**What I’ll pass on.** I’m not a 3D artist or a lighting designer, and large builds need a fabricator. I know good people in all three and will say early if a project needs them.
+**How I bill.** Through my own limited company, Charlie Robert Williams Ltd, since 2014. Hourly, daily or fixed-price; US clients can engage me directly and be invoiced in dollars, with no employer of record.
 
-<div class="links"><a class="button" href="mailto:c@harl.ie">Email me about a project</a> <a href="/CHooperWilliams-CV-Creative-2026.pdf">Download CV (PDF)</a></div>
+**What I’ll pass on.** I’m not a native Android developer, a 3D artist or a lighting designer, and large builds need a fabricator. I know good people for all of those and will say early if a project needs them.
+
+<div class="links"><a class="button" href="mailto:c@harl.ie">Email me about a project</a> <a href="/CHooperWilliams-CV-2026.pdf">CV, iOS (PDF)</a> <a href="/CHooperWilliams-CV-Creative-2026.pdf">CV, creative technology (PDF)</a></div>

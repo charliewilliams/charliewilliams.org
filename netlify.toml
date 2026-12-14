@@ -13,11 +13,8 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
-# Old iOS-era URLs
-[[redirects]]
-  from = "/work/"
-  to = "/ios/"
-  status = 301
+# Old iOS case-study URLs (/work/ itself is now the combined work page,
+# which shadows this rule because it exists as a file)
 [[redirects]]
   from = "/work/*"
   to = "/ios/:splat"

@@ -7,8 +7,8 @@ disableKinds = ['taxonomy','term']
 
 [params]
 name = 'Charlie Hooper-Williams'
-role = 'Creative technologist'
-description = 'Creative technologist in Bath, UK. Interactive installations, live visuals and real-time systems in TouchDesigner and Python. Also a senior iOS engineer since 2012.'
+role = 'Software engineer'
+description = 'Software engineer in Bath, UK. iOS apps since 2012, starting at Shazam, and interactive installations and live visuals in TouchDesigner and Python. Most of it to do with music and sound.'
 email = 'c@harl.ie'
 cv_url = '/CHooperWilliams-CV-2026.pdf'
 cv_creative_url = '/CHooperWilliams-CV-Creative-2026.pdf'
@@ -27,17 +27,13 @@ ios_rate_from = 175
 
 [menu]
   [[menu.main]]
-    name = 'Projects'
-    url = '/projects/'
+    name = 'Work'
+    url = '/work/'
     weight = 1
   [[menu.main]]
     name = 'Services'
     url = '/services/'
     weight = 2
-  [[menu.main]]
-    name = 'iOS'
-    url = '/ios/'
-    weight = 3
   [[menu.main]]
     name = 'About'
     url = '/about/'

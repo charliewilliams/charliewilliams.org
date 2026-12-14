@@ -1,0 +1,25 @@
+{{/* The two bodies of work, side by side. Used on the homepage and /work/. */}}
+{{ $ios := (where site.RegularPages "Section" "ios").ByWeight }}
+{{ $proj := (where site.RegularPages "Section" "projects").ByWeight }}
+<div class="halves">
+  <section class="half">
+    <div class="half-head">
+      <h2>Apps and product</h2>
+      <a href="{{ "/ios/" | relURL }}">iOS case studies</a>
+    </div>
+    <div class="items">
+      {{ range $ios }}{{ partial "item.html" (dict "page" .) }}{{ end }}
+      {{ partial "item.html" (dict "page" . "href" "https://c.harl.ie/singsmash/" "name" "SingSmash" "period" "2010–" "blurb" "My own iPhone and iPad game, played by singing. Featured by BBC Music Magazine, Classic FM and ITV." "tools" "iOS, real-time pitch tracking") }}
+      {{ partial "item.html" (dict "page" . "href" "https://c.harl.ie/jingle/" "name" "Jingle+" "period" "2010–" "blurb" "A physical-modelling shaker driven by the accelerometer. Over half a million downloads." "tools" "iOS, accelerometer, physical modelling") }}
+    </div>
+  </section>
+  <section class="half">
+    <div class="half-head">
+      <h2>Installations and live visuals</h2>
+      <a href="{{ "/projects/" | relURL }}">All projects</a>
+    </div>
+    <div class="items">
+      {{ range $proj }}{{ partial "item.html" (dict "page" .) }}{{ end }}
+    </div>
+  </section>
+</div>

@@ -4,6 +4,7 @@ client = 'River Health'
 role = 'Lead iOS Developer'
 period = '2022–2024'
 stack = 'Swift · SwiftUI · iOS · Patient data'
+blurb = 'Sole iOS developer on a telehealth app, rebuilt for patient privacy and usability.'
 weight = 40
 summary = 'Sole iOS developer on River Health, a telehealth product, rebuilding the app to protect patient privacy and keep clinician–patient communication reliable.'
 +++

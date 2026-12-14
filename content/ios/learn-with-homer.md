@@ -4,6 +4,7 @@ client = 'Learn With Homer'
 role = 'Lead iOS Developer'
 period = '2015–2018'
 stack = 'Swift · UIKit · Adaptive layout'
+blurb = 'Trained the whole engineering team in Swift and led it through the company’s acquisition.'
 weight = 20
 summary = 'A team of web and backend developers, a native iOS product to ship, and no in-house Swift, very early in Swift’s life. I trained the whole team, then re-architected a content library that survived every device Apple has released since.'
 +++

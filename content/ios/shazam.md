@@ -4,6 +4,7 @@ client = 'Shazam'
 role = 'iOS Developer'
 period = '2012–2014'
 stack = 'Objective-C · iOS · UIKit · Core Animation'
+blurb = 'One of five iOS engineers. Built the audio-reactive ‘listening’ animation, through 250 million downloads.'
 weight = 30
 image = '/img/shazam-listening.jpg'
 image_alt = 'The Shazam listening screen on iPhone'

@@ -1,7 +1,7 @@
 +++
 title = 'iOS'
 heading = 'iOS engineering'
-summary = 'Alongside the creative work, I’ve been shipping iOS apps since 2012, starting at Shazam. I still take contracts: hands-on Swift work, rescuing apps that have stopped shipping, and fractional leadership.'
+summary = 'I’ve been shipping iOS apps since 2012, starting at Shazam. Hands-on Swift work, rescuing apps that have stopped shipping, and fractional technical leadership.'
 +++
 
 ## Ways to work together

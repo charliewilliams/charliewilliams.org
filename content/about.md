@@ -1,15 +1,15 @@
 +++
 title = 'About'
-summary = 'Composer, pianist and software engineer, based in Bath. I build interactive and audiovisual systems, mostly in TouchDesigner and Python.'
+summary = 'Software engineer, composer and pianist, based in Bath. I build iOS apps, and installations and live systems in TouchDesigner and Python.'
 +++
 
 <img class="portrait" src="/img/charlie.jpg" alt="Charlie Hooper-Williams">
 
-I trained as a concert pianist at Northwestern, then did an MPhil at Cambridge’s Centre for Music and Science, where my research included SingSmash, a singing-controlled game for iPhone. I joined Shazam’s iOS team in 2012 and have worked as a software engineer ever since.
+I’m a software engineer. I joined Shazam’s iOS team in 2012, and since then I’ve led iOS at Learn With Homer through an acquisition, been sole iOS developer on a telehealth product, and spent six years as fractional CTO at Wingman. I work through my own company, mostly for US and UK clients.
 
-For most of that time the music and the code ran side by side. I wrote apps for clients during the week and built generative visuals, electronic instruments and sensor networks for my own work. Over the last few years they’ve merged. My concerts now run with a live system of visuals and lighting that I built in TouchDesigner, and that system grew into [Play & See](/projects/play-and-see/), an installation that premiered at Arnolfini and has run on the children’s ward at the Royal United Hospital in Bath.
+Before any of that I trained as a concert pianist at Northwestern and did an MPhil at Cambridge’s Centre for Music and Science, where my research included SingSmash, a game you play by singing. Music never went away. Alongside client work I’ve built generative visuals, electronic instruments and sensor networks, and my concerts now run on a visuals and lighting system I built in TouchDesigner. That system grew into [Play & See](/projects/play-and-see/), an installation that premiered at Arnolfini and has run on the children’s ward at the Royal United Hospital in Bath.
 
-So when I take on TouchDesigner work, you get someone who reads a score and writes production software, and has had to keep both working in front of an audience.
+The two halves feed each other. The installation work keeps me close to real-time audio, hardware and people who have never seen the thing before. The app work is why my installations are built like production software: tested, maintainable, and able to run all day without me.
 
 ## Selected recognition
 
@@ -31,10 +31,6 @@ So when I take on TouchDesigner work, you get someone who reads a score and writ
 - Lecturer, MFA Music Composition for the Screen, Columbia College Chicago, 2006–2010
 - Faculty, Northwestern University School of Music, 2001–2003
 - Swift course for Epocrates through NewCircle, San Francisco, 2015, and CodeFirst:Girls, Bath, 2014–2015
-
-## The software side
-
-Shazam’s iOS team, where I built the listening animation. Lead iOS at Learn With Homer through its acquisition. Six years as fractional CTO at Wingman. Apps of my own including SingSmash and Jingle+, which passed half a million downloads. The details are on the [iOS page](/ios/).
 
 ## Elsewhere
 

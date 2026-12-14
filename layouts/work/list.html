@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="wrap">
+  <div class="page-head">
+    <h1>{{ .Params.heading | default .Title }}</h1>
+    {{ with .Params.summary }}<p class="lede">{{ . }}</p>{{ end }}
+  </div>
+  {{ partial "two-halves.html" . }}
+  <div class="links">
+    <a class="button" href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a>
+    <a href="{{ .Site.Params.cv_url }}">CV, iOS (PDF)</a>
+    <a href="{{ .Site.Params.cv_creative_url }}">CV, creative technology (PDF)</a>
+  </div>
+</div>
+{{ end }}

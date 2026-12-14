@@ -158,3 +158,38 @@ a:focus-visible{outline:2px solid var(--gold); outline-offset:3px}
 @media (max-width:820px){ .date{grid-template-columns:1fr} }
 .tile .img.empty{aspect-ratio:3/2; display:flex; align-items:center; justify-content:center; background:var(--bg-2); color:var(--dim); font-size:clamp(1.4rem,3vw,2.2rem); font-variation-settings:"wdth" 115; letter-spacing:-.02em}
 .tile:hover .img.empty{color:var(--gold)}
+
+/* home: balanced intro */
+.home-intro{display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); gap:32px 64px; padding:56px 0 52px; align-items:start}
+.home-intro-text p.big{font-size:clamp(1.05rem,1.4vw,1.2rem); line-height:1.5; color:var(--fg-2)}
+.home-intro-text p + p{margin-top:16px}
+.contact-line{margin-top:26px !important; display:flex; gap:16px; align-items:center; flex-wrap:wrap; font-size:15px; color:var(--dim)}
+
+/* two images, equal weight */
+.pair{display:grid; grid-template-columns:1fr 1fr; gap:28px}
+.pair-item{text-decoration:none; display:block}
+.pair-item .img{background:var(--bg-2); overflow:hidden}
+.pair-item img{width:100%; aspect-ratio:16/10; object-fit:cover; transition:transform .5s ease}
+.pair-item:hover img{transform:scale(1.015)}
+.pair-item .cap{display:flex; gap:6px 16px; align-items:baseline; margin-top:12px; flex-wrap:wrap}
+.pair-item .cap span{color:var(--dim); font-size:15px}
+.pair-item:hover h3{color:var(--gold)}
+
+/* the two halves of the work */
+.halves{display:grid; grid-template-columns:1fr 1fr; gap:48px 56px}
+.half-head{display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; margin-bottom:18px}
+.half-head h2{font-size:clamp(1.3rem,2vw,1.6rem)}
+.half-head a{margin-left:auto; font-size:15px}
+.items{border-top:1px solid var(--line)}
+.item{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:2px 16px; padding:16px 0; border-bottom:1px solid var(--line); text-decoration:none}
+.item .t{font-weight:500; font-size:1.05rem}
+.item .y{color:var(--dim); font-size:14px; font-variant-numeric:tabular-nums}
+.item .s{grid-column:1/-1; color:var(--fg-2); font-size:15.5px; line-height:1.45}
+.item .v{grid-column:1/-1; color:var(--dim); font-size:13.5px}
+.item:hover .t{color:var(--gold)}
+
+@media (max-width:820px){
+  .home-intro, .pair, .halves{grid-template-columns:1fr}
+  .home-intro{padding:36px 0 40px}
+}
+.home-intro h1{font-size:clamp(2rem,4.2vw,3.4rem)}

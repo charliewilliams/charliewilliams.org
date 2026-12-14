@@ -4,6 +4,7 @@ client = 'Wingman'
 role = 'Fractional CTO'
 period = '2019–2025'
 stack = 'Swift · iOS · Backend · Cloud infrastructure'
+blurb = 'Took an agency-built dating app in-house, built the engineering team and scaled it internationally.'
 weight = 10
 summary = 'Fractional CTO for a dating startup. I onshored the agency-built MVP, brought the product up to a standard worth scaling, built the engineering team, and grew it internationally.'
 +++

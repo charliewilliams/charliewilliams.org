@@ -1,0 +1,8 @@
+{{/* One line of work: name, years, a sentence, and what it was built with. */}}
+{{ $p := .page }}
+<a class="item" href="{{ .href | default $p.RelPermalink }}">
+  <span class="t">{{ .name | default ($p.Params.client | default $p.Title) }}</span>
+  <span class="y">{{ .period | default $p.Params.period }}</span>
+  <span class="s">{{ .blurb | default $p.Params.blurb }}</span>
+  {{ with (.tools | default ($p.Params.tools | default $p.Params.role)) }}<span class="v">{{ . }}</span>{{ end }}
+</a>

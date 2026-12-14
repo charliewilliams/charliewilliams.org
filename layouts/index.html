@@ -1,64 +1,54 @@
 {{ define "main" }}
-<figure class="hero-img">
-  <img src="/img/projects/play-and-see.jpg" alt="A visitor plays a piano in front of a large projected image that moves with the music">
-  <figcaption><a href="/projects/play-and-see/">Play &amp; See</a>, an interactive piano installation built in TouchDesigner.</figcaption>
-</figure>
-
 <div class="wrap">
-  <section class="intro">
-    <div>
-      <h1>I build interactive installations and live visual systems, mostly in TouchDesigner and Python.</h1>
-    </div>
-    <div class="tools">
-      <b>Working in:</b> TouchDesigner, Python, MIDI, sensors and microcontrollers (Arduino, Teensy), projection and lighting.<br>
-      <b>Before that:</b> openFrameworks, Processing, C++.<br>
-      <b>Day job since 2012:</b> Swift and iOS.
+  <section class="home-intro">
+    <h1>Software engineer for apps, installations and live music systems.</h1>
+    <div class="home-intro-text">
+      <p class="big">I’ve shipped software since 2012, starting as one of five engineers on Shazam’s iOS team. Since then I’ve led iOS teams, been a fractional CTO, and built installations and performance systems in TouchDesigner and Python.</p>
+      <p class="big">I’m also a composer and pianist, so most of what I make has sound at the centre of it: an app that listens, a game you play by singing, a piano that changes the room around it.</p>
+      <p class="contact-line"><a class="button" href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a> <span>Bath, UK. US and UK citizen.</span></p>
     </div>
   </section>
 
-  <div class="intro" style="margin-top:36px; align-items:start">
-    <div>
-      <p class="big">I’m a composer and pianist, and I’ve been a professional software engineer since 2012. Most of my work sits where those overlap: systems that respond to people in real time and keep working when there’s nobody technical in the room.</p>
-      <p class="big">My own pieces include <a href="{{ "/projects/play-and-see/" | relURL }}">Play &amp; See</a>, which tours and has run on a children’s ward in Bath, and the reactive visuals and lighting for my <a href="{{ .Site.Params.music_site }}">concerts</a>. I also take on TouchDesigner and Python work for artists, studios, venues and agencies.</p>
-    </div>
-    <div>
-      <p><a class="button" href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
-    </div>
+  <div class="pair">
+    <a class="pair-item" href="{{ "/ios/shazam/" | relURL }}">
+      <div class="img"><img src="/img/shazam-listening.jpg" alt="The Shazam listening screen on an iPhone"></div>
+      <div class="cap"><h3>Shazam</h3><span>The listening animation, 2012–14</span></div>
+    </a>
+    <a class="pair-item" href="{{ "/projects/play-and-see/" | relURL }}">
+      <div class="img"><img src="/img/projects/play-and-see.jpg" alt="A visitor plays a piano in front of a large projected image that moves with the music"></div>
+      <div class="cap"><h3>Play &amp; See</h3><span>Interactive piano installation, 2025–</span></div>
+    </a>
   </div>
 
   <section class="section">
-    <div class="section-head">
-      <h2>More projects</h2>
-      <a href="{{ "/projects/" | relURL }}">All projects</a>
-    </div>
-    <div class="grid">
-      {{ range first 4 (after 1 (where (where .Site.RegularPages "Section" "projects") "Params.image" "!=" nil).ByWeight) }}
-        {{ partial "tile.html" (dict "page" . "class" "") }}
-      {{ end }}
-    </div>
+    {{ partial "two-halves.html" . }}
   </section>
 
   <section class="section">
     <div class="section-head">
       <h2>Work I take on</h2>
-      <a href="{{ "/services/" | relURL }}">More detail</a>
+      <a href="{{ "/services/" | relURL }}">Services and rates</a>
     </div>
     <div class="offers">
       <div class="offer">
-        <h3>TouchDesigner development</h3>
-        <p>Building the system behind an installation, exhibit or show, or joining a team that already has one. Python inside TouchDesigner, custom components, and making a project fast and stable enough to run all day.</p>
+        <h3>Senior iOS engineering</h3>
+        <p>Swift and SwiftUI, embedded with your team or on a defined piece of work. Releases stuck in App Store review, inherited codebases, and getting an app back from an outside agency.</p>
       </div>
       <div class="offer">
-        <h3>Sensors, instruments and hardware</h3>
-        <p>Getting the physical world into the patch: pianos and MIDI controllers, distance and motion sensors, microcontrollers. I’ve built instruments from scratch and know where the wiring tends to fail.</p>
+        <h3>TouchDesigner and Python</h3>
+        <p>The system behind an installation, exhibit or show, or an extra pair of hands on a team that already has one. Built to run all day without anyone technical in the room.</p>
       </div>
       <div class="offer">
-        <h3>Live visuals for musicians</h3>
-        <p>Visuals and lighting that follow a live performance instead of a timeline. I play my own shows with one, so I know what a performer needs on stage.</p>
+        <h3>Audio and music software</h3>
+        <p>Apps and systems that listen, react to sound, or make it: from Shazam’s listening screen to a singing-controlled game to visuals that follow a live pianist.</p>
       </div>
       <div class="offer">
-        <h3>Teaching TouchDesigner</h3>
-        <p>Workshops for beginners and for artists who want to move off templates. I’ve taught since 2001, at Northwestern, Columbia College Chicago and in community settings.</p>
+        <h3>Sensors and hardware</h3>
+        <p>Getting the physical world into software: MIDI instruments, distance and motion sensors, Arduino and Teensy builds. I’ve designed instruments from scratch.</p>
+      </div>
+      <div class="offer">
+        <h3>Technical leadership</h3>
+        <p>Fractional CTO or head of mobile, two or three days a week. I’ve trained whole teams in Swift and taken companies through an acquisition and an agency handover.</p>
       </div>
     </div>
   </section>
@@ -69,14 +59,6 @@
       <a href="{{ hugo.Data.workshops.all_dates }}">All dates ↗</a>
     </div>
     {{ partial "workshops.html" . }}
-  </section>
-
-  <section class="aside">
-    <h2>Need an iOS engineer?</h2>
-    <div>
-      <p>I still take iOS contracts. I was one of five iOS engineers at Shazam, led iOS at Learn With Homer through an acquisition, and was a fractional CTO for six years. Swift, SwiftUI, App Store delivery, and rescuing apps that have stopped shipping.</p>
-      <p><a href="{{ "/ios/" | relURL }}">iOS case studies and rates</a></p>
-    </div>
   </section>
 </div>
 {{ end }}
