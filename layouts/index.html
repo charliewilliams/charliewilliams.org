@@ -32,7 +32,7 @@
       <a href="{{ "/projects/" | relURL }}">All projects</a>
     </div>
     <div class="grid">
-      {{ range first 4 (after 1 (where .Site.RegularPages "Section" "projects").ByWeight) }}
+      {{ range first 4 (after 1 (where (where .Site.RegularPages "Section" "projects") "Params.image" "!=" nil).ByWeight) }}
         {{ partial "tile.html" (dict "page" . "class" "") }}
       {{ end }}
     </div>
@@ -61,6 +61,14 @@
         <p>Workshops for beginners and for artists who want to move off templates. I’ve taught since 2001, at Northwestern, Columbia College Chicago and in community settings.</p>
       </div>
     </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Upcoming workshops</h2>
+      <a href="{{ hugo.Data.workshops.all_dates }}">All dates ↗</a>
+    </div>
+    {{ partial "workshops.html" . }}
   </section>
 
   <section class="aside">

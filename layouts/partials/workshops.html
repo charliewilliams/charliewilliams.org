@@ -1,0 +1,16 @@
+{{ $w := hugo.Data.workshops }}
+{{ $today := now.Format "2006-01-02" }}
+{{ $up := slice }}
+{{ range $w.dates }}{{ if ge (time.Format "2006-01-02" .date) $today }}{{ $up = $up | append . }}{{ end }}{{ end }}
+{{ with $up }}
+<div class="dates">
+  {{ range . }}
+  <a class="date" href="{{ .url }}">
+    <span class="d">{{ time.Format "Mon 2 Jan 2006" .date }}</span>
+    <span class="n">{{ .title }}</span>
+    <span class="p">{{ .place }} · Book ↗</span>
+  </a>
+  {{ end }}
+</div>
+{{ end }}
+<p class="small" style="margin-top:14px">{{ if $up }}Public workshops, 10am start. {{ end }}All dates are on <a href="{{ $w.all_dates }}">my music site</a>. Schools, universities and venues can <a href="{{ $w.hosted }}">book a workshop</a> for their own group.</p>

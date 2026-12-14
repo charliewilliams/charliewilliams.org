@@ -6,7 +6,7 @@ where = 'Arnolfini, Bristol · Royal United Hospital, Bath · touring'
 weight = 10
 image = '/img/projects/play-and-see.jpg'
 image_alt = 'A visitor at the piano in front of a large projected image'
-blurb = 'A piano anyone can walk up to. Each note changes the scene projected in front of them. Touring, and in use on a children’s ward.'
+blurb = 'A piano anyone can walk up to. Each note changes the scene projected in front of them. Touring, and has run on a children’s ward.'
 summary = 'An installation built around a real piano. Whatever you play, however little you know, the room answers: birds, trees, tunnels, light.'
 +++
 

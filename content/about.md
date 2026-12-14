@@ -39,3 +39,5 @@ Shazam’s iOS team, where I built the listening animation. Lead iOS at Learn Wi
 My albums, concert dates and the Play & See booking pages are at [charliehooperwilliams.com](https://charliehooperwilliams.com). Older projects going back to 1997 are at [c.harl.ie](https://c.harl.ie).
 
 The best way to reach me is email: [c@harl.ie](mailto:c@harl.ie).
+
+<div class="links"><a class="button" href="mailto:c@harl.ie">Email me</a> <a href="/CHooperWilliams-CV-Creative-2026.pdf">CV, creative technology (PDF)</a> <a href="/CHooperWilliams-CV-2026.pdf">CV, iOS (PDF)</a></div>

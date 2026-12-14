@@ -51,6 +51,10 @@ summary = 'I work with artists, studios, agencies, museums and venues, either on
 
 </div>
 
+## Upcoming workshops
+
+{{< workshops >}}
+
 ## Practical details
 
 **Where.** Based in Bath, UK, within easy reach of Bristol and London. Happy to be onsite for install, tech rehearsal and opening, and to work remotely the rest of the time. I hold US and UK citizenship, so US work needs no visa.
@@ -59,4 +63,4 @@ summary = 'I work with artists, studios, agencies, museums and venues, either on
 
 **What I’ll pass on.** I’m not a 3D artist or a lighting designer, and large builds need a fabricator. I know good people in all three and will say early if a project needs them.
 
-<div class="links"><a class="button" href="mailto:c@harl.ie">Email me about a project</a></div>
+<div class="links"><a class="button" href="mailto:c@harl.ie">Email me about a project</a> <a href="/CHooperWilliams-CV-Creative-2026.pdf">Download CV (PDF)</a></div>

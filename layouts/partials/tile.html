@@ -1,6 +1,6 @@
 {{ $p := .page }}
 <a class="tile {{ .class }}" href="{{ $p.RelPermalink }}">
-  {{ with $p.Params.image }}<div class="img"><img src="{{ . }}" alt="{{ $p.Params.image_alt | default $p.Title }}" loading="lazy"></div>{{ end }}
+  {{ with $p.Params.image }}<div class="img"><img src="{{ . }}" alt="{{ $p.Params.image_alt | default $p.Title }}" loading="lazy"></div>{{ else }}<div class="img empty"><span>{{ $p.Title }}</span></div>{{ end }}
   <div class="cap"><h3>{{ $p.Title }}</h3><span class="yr">{{ $p.Params.period }}</span></div>
   {{ with $p.Params.blurb }}<p>{{ . }}</p>{{ end }}
   {{ with $p.Params.tools }}<div class="via">{{ . }}</div>{{ end }}

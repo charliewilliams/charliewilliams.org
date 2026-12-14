@@ -1,0 +1,28 @@
+# Upcoming public workshops. Source of truth is the Bandsintown listing on
+# charliehooperwilliams.com/live; dates before the build date are hidden.
+all_dates = 'https://charliehooperwilliams.com/live'
+hosted = 'https://charliehooperwilliams.com/installations/workshops/'
+
+[[dates]]
+title = 'Introduction to TouchDesigner'
+date = 2027-02-03
+place = 'Bath'
+url = 'https://www.bandsintown.com/e/109236341'
+
+[[dates]]
+title = 'Building Interactive Installations with TouchDesigner'
+date = 2027-03-03
+place = 'Bath'
+url = 'https://www.bandsintown.com/e/109236344'
+
+[[dates]]
+title = 'Advanced TouchDesigner'
+date = 2027-04-14
+place = 'Bath'
+url = 'https://www.bandsintown.com/e/109236346'
+
+[[dates]]
+title = 'Arduino and Raspberry Pi for Beginners'
+date = 2027-04-21
+place = 'Bath'
+url = 'https://www.bandsintown.com/e/109236348'

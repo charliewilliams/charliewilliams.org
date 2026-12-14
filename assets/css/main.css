@@ -146,3 +146,15 @@ a:focus-visible{outline:2px solid var(--gold); outline-offset:3px}
   .section{margin-top:80px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* workshop dates */
+.dates{border-top:1px solid var(--line)}
+.date{display:grid; grid-template-columns:150px minmax(0,1fr) auto; gap:4px 24px; padding:14px 0; border-bottom:1px solid var(--line); text-decoration:none; align-items:baseline}
+.date .d{color:var(--dim); font-size:15px; font-variant-numeric:tabular-nums}
+.date .n{font-weight:500}
+.date .p{color:var(--dim); font-size:15px}
+.date:hover .n, .date:hover .p{color:var(--gold)}
+.small{font-size:15px; color:var(--dim)}
+@media (max-width:820px){ .date{grid-template-columns:1fr} }
+.tile .img.empty{aspect-ratio:3/2; display:flex; align-items:center; justify-content:center; background:var(--bg-2); color:var(--dim); font-size:clamp(1.4rem,3vw,2.2rem); font-variation-settings:"wdth" 115; letter-spacing:-.02em}
+.tile:hover .img.empty{color:var(--gold)}

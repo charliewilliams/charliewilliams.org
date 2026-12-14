@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Charlie Hooper-Williams, CV (creative technology)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+<style>
+  @page { size: A4; margin: 0; }
+  :root{
+    --ink:#161614; --ink-2:#3d3c38; --muted:#77756e;
+    --line:#dcdad3; --gold:#a8741a; --paper:#fff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0; padding:0}
+  body{
+    width:210mm; min-height:297mm; background:var(--paper); color:var(--ink);
+    font-family:"Archivo",system-ui,sans-serif; font-size:8.2pt; line-height:1.32;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit; text-decoration:none}
+  .page{padding:7.5mm 13mm 4.5mm}
+
+  header{display:flex; justify-content:space-between; align-items:flex-end; gap:18px; padding-bottom:7pt; margin-bottom:9pt; border-bottom:1.2pt solid var(--ink)}
+  h1{margin:0; font-size:23pt; font-weight:600; letter-spacing:-.025em; line-height:1; font-variation-settings:"wdth" 110}
+  .role{margin-top:5pt; font-size:10pt; color:var(--ink-2)}
+  .role b{color:var(--gold); font-weight:600}
+  .contact{text-align:right; font-size:8pt; color:var(--ink-2); line-height:1.55}
+  .contact .lead{color:var(--ink); font-weight:600}
+
+  .lede{font-size:8.8pt; line-height:1.38; color:var(--ink-2); margin:0 0 11pt}
+  .lede strong{color:var(--ink); font-weight:600}
+
+  .cols{display:grid; grid-template-columns:1fr 58mm; gap:10mm; align-items:start}
+  section{margin-bottom:8pt}
+  h2{margin:0 0 6pt; font-size:10pt; font-weight:600; letter-spacing:-.01em; color:var(--gold); padding-bottom:2.5pt; border-bottom:.7pt solid var(--line)}
+
+  .e{margin-bottom:5.5pt; break-inside:avoid}
+  .e:last-child{margin-bottom:0}
+  .eh{display:flex; justify-content:space-between; align-items:baseline; gap:10pt}
+  .eh .t{font-weight:600; font-size:9.1pt}
+  .eh .t .c{font-weight:400; color:var(--ink-2)}
+  .eh .y{font-size:7.6pt; color:var(--muted); white-space:nowrap; font-variant-numeric:tabular-nums}
+  .e p{margin:1pt 0 0; color:var(--ink-2); font-size:8pt}
+  .e .tools{margin-top:1.5pt; font-size:7.5pt; color:var(--muted)}
+
+  .sw .e{margin-bottom:4pt}
+  .sw .e p{margin-top:.5pt}
+
+  .side section{margin-bottom:8pt}
+  .s{margin-bottom:3pt; font-size:7.6pt; break-inside:avoid}
+  .s .t{font-weight:600; display:block}
+  .s .o{color:var(--ink-2)}
+  .s .y{color:var(--muted)}
+  .skills{font-size:7.7pt; color:var(--ink-2); line-height:1.5}
+  .skills b{color:var(--ink); font-weight:600}
+
+  footer{margin-top:8pt; padding-top:5pt; border-top:.7pt solid var(--line); display:flex; justify-content:space-between; font-size:7.4pt; color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div>
+      <h1>Charlie Hooper-Williams</h1>
+      <div class="role"><b>Creative technologist</b> · TouchDesigner, Python, interactive installations, live visuals</div>
+    </div>
+    <div class="contact">
+      <div class="lead">charliewilliams.org</div>
+      <div><a href="mailto:c@harl.ie">c@harl.ie</a> · +44 (0)7904 414244</div>
+      <div>Bath, UK · US &amp; UK citizen</div>
+    </div>
+  </header>
+
+  <p class="lede">Composer, pianist and software engineer. I build interactive installations and live audiovisual systems, mostly in <strong>TouchDesigner and Python</strong>, and have shipped production software since 2012, starting on the <strong>iOS team at Shazam</strong>. My installation <strong>Play &amp; See</strong> premiered at Arnolfini and has run on the children’s ward at the Royal United Hospital, Bath. I perform my own concerts with a live visuals and lighting system I built, most recently at <strong>SXSW London</strong>.</p>
+
+  <div class="cols">
+    <div class="main">
+
+      <section>
+        <h2>Installations, instruments and performance systems</h2>
+
+        <div class="e">
+          <div class="eh"><span class="t">Play &amp; See <span class="c">· interactive installation</span></span><span class="y">2025–</span></div>
+          <p>A real piano that anyone can play, whatever their experience; every note shapes the scene projected in front of them. Premiered at Arnolfini, Bristol. The Hospital Edition, developed with Art at the Heart of the RUH and Designability, has run on the children’s ward at the Royal United Hospital, Bath: 73% average engagement per session, published as a CreaTech case study by the National Centre for Creative Health. Funded by Arts Council England, The Marchus Trust, Studio Innovation Fund and MyWorld.</p>
+          <div class="tools">TouchDesigner · Python · MIDI piano · projection · lighting</div>
+        </div>
+
+        <div class="e">
+          <div class="eh"><span class="t">Live visuals and lighting <span class="c">· own concerts</span></span><span class="y">2022–</span></div>
+          <p>A performance system of visuals and lights that follows the live playing, not a timeline, so no two shows look the same. Performed with the albums <em>Say You’re With Me</em> and <em>The Book of Fixed Stars</em>. SXSW London showcase 2026: “the highlight of the festival” (Adem Holness, Head of Music).</p>
+          <div class="tools">TouchDesigner · Python · MIDI</div>
+        </div>
+
+        <div class="e">
+          <div class="eh"><span class="t">Baby Pod <span class="c">· commission for Jim Cornick</span></span><span class="y">2026</span></div>
+          <p>Sensor-triggered audio/visual installation: distance sensors wired into a TouchDesigner scene that responds as people approach.</p>
+          <div class="tools">TouchDesigner · Python · distance sensors</div>
+        </div>
+
+        <div class="e">
+          <div class="eh"><span class="t">The Sea Was Never Blue <span class="c">· album and generative video</span></span><span class="y">2019</span></div>
+          <p>Debut album with a generative video for every track, each driven by the piano performance. Reached #2 in the UK iTunes classical chart.</p>
+          <div class="tools">openFrameworks · Processing · C++ · Java</div>
+        </div>
+
+        <div class="e">
+          <div class="eh"><span class="t">Organ Donor #1 and #2 <span class="c">· electronic instruments</span></span><span class="y">2018</span></div>
+          <p>1970s electronic organ parts rebuilt as standalone instruments: bass pedals as a MIDI controller on a custom PCB, and the organ’s rhythm circuitry with its valve amplifier. Featured on Hackaday and in <em>HackSpace</em> magazine; code on GitHub.</p>
+          <div class="tools">Teensy · Arduino · custom PCB · MIDI over USB and DIN</div>
+        </div>
+
+        <div class="e">
+          <div class="eh"><span class="t">Synthetic community #1 <span class="c">· artist residency, Wageningen University</span></span><span class="y">2016–18</span></div>
+          <p>A colony of electronic “organisms” on biomorphic circuit boards, signalling to each other with electrical pulses and keeping a circadian rhythm. Exhibited at the Forum, Wageningen Campus, 2018.</p>
+          <div class="tools">Custom circuit boards · PJON networking</div>
+        </div>
+      </section>
+
+      <section class="sw">
+        <h2>Software engineering</h2>
+        <div class="e">
+          <div class="eh"><span class="t">Fractional CTO <span class="c">· Wingman</span></span><span class="y">2019–2025</span></div>
+          <p>Took an agency-built dating app in-house, built the engineering team and scaled it internationally.</p>
+        </div>
+        <div class="e">
+          <div class="eh"><span class="t">Lead iOS Developer <span class="c">· River Health; Learn With Homer</span></span><span class="y">2022–24; 2015–18</span></div>
+          <p>Sole iOS developer on a telehealth product. At Homer, trained the whole engineering team in Swift and led it through the company’s acquisition.</p>
+        </div>
+        <div class="e">
+          <div class="eh"><span class="t">iOS Developer <span class="c">· Shazam</span></span><span class="y">2012–2014</span></div>
+          <p>One of five engineers on the iOS team. Designed and built the audio-reactive ‘listening’ animations during a run to 250M+ downloads.</p>
+        </div>
+        <div class="e">
+          <div class="eh"><span class="t">Apps <span class="c">· SingSmash, Jingle+, Cuddlr</span></span><span class="y">2010–2016</span></div>
+          <p>A game controlled by singing (BBC Music Magazine, Classic FM, ITV); a physical-modelling shaker with 500k+ downloads; and Cuddlr, built with artist Jeff Kulak, with 250,000+ users and worldwide press.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Talks</h2>
+        <p class="e" style="margin:0; color:var(--ink-2); font-size:8pt"><b style="color:var(--ink); font-weight:600">How I See Music Using Code</b>, TEDxBath, 2019 · <b style="color:var(--ink); font-weight:600">What If You Could See Music?</b>, TEDxCorsham, 2019 · <b style="color:var(--ink); font-weight:600">Biomimetic Electronics</b>, Pervasive Media Studio and University of Bristol, 2018 · <b style="color:var(--ink); font-weight:600">Never Give Up on Quitting</b>, TEDxWageningenUniversity, 2018</p>
+      </section>
+
+    </div>
+
+    <div class="side">
+
+      <section>
+        <h2>Tools</h2>
+        <div class="skills">
+          <b>Real-time:</b> TouchDesigner, Python<br>
+          <b>Input and hardware:</b> MIDI, distance and motion sensors, Arduino, Teensy, Raspberry Pi, PCB design<br>
+          <b>Output:</b> projection, lighting<br>
+          <b>Creative coding:</b> openFrameworks, Processing, C++<br>
+          <b>Apps:</b> Swift, SwiftUI, iOS
+        </div>
+      </section>
+
+      <section>
+        <h2>Recognition and funding</h2>
+        <div class="s"><span class="t">SXSW London showcase</span><span class="y">2026</span></div>
+        <div class="s"><span class="t">Studio Innovation Fund</span><span class="y">2026</span></div>
+        <div class="s"><span class="t">MyWorld Fellowship</span><span class="y">2024</span></div>
+        <div class="s"><span class="t">Arts Council England project grants</span><span class="y">2019, 2024</span></div>
+        <div class="s"><span class="t">PRS Foundation Early Career Promoters’ Fund</span><span class="y">2024</span></div>
+        <div class="s"><span class="t">Creative Business Growth Fund</span><span class="o">West England Combined Authority · </span><span class="y">2022</span></div>
+        <div class="s"><span class="t">CreaTech 100, Ones to Watch</span><span class="o">UK Creative Industries Council · </span><span class="y">2021</span></div>
+        <div class="s"><span class="t">Rising Star</span><span class="o">Cambridge Festival of Ideas · </span><span class="y">2012</span></div>
+      </section>
+
+
+      <section>
+        <h2>Teaching</h2>
+        <div class="s"><span class="t">Upcoming public workshops, Bath</span><span class="o">Introduction to TouchDesigner; Building Interactive Installations with TouchDesigner; Advanced TouchDesigner; Arduino and Raspberry Pi for Beginners · </span><span class="y"><a href="https://charliehooperwilliams.com/live">Feb–Apr 2027</a></span></div>
+        <div class="s"><span class="t">Creative coding and live visuals workshops</span><span class="o">Schools, universities and venues; Knowle West Media Centre, Bristol · </span><span class="y">2019–</span></div>
+        <div class="s"><span class="t">Lecturer, MFA Music Composition for the Screen</span><span class="o">Columbia College Chicago · </span><span class="y">2006–10</span></div>
+        <div class="s"><span class="t">Faculty, School of Music</span><span class="o">Northwestern University · </span><span class="y">2001–03</span></div>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="s"><span class="t">MPhil, Distinction</span><span class="o">Centre for Music and Science, University of Cambridge · </span><span class="y">2012</span></div>
+        <div class="s"><span class="t">BMus, Piano Performance</span><span class="o">Northwestern University · </span><span class="y">2001</span></div>
+      </section>
+
+    </div>
+  </div>
+
+  <footer>
+    <span>Projects: <a href="https://charliewilliams.org/projects/">charliewilliams.org/projects</a></span>
+    <span>Music, shows and workshop dates: <a href="https://charliehooperwilliams.com">charliehooperwilliams.com</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
